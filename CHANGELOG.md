@@ -5,6 +5,8 @@ callers raises the minor version.
 
 ## Unreleased
 
+* Reproducible setup and verification for cloud sessions, with a Claude skill: `docs/CLOUD_SETUP.md`. No change to the engines.
+
 ## 0.9.0 - Public Preview
 
 First public release candidate. Earlier development versions were not published.

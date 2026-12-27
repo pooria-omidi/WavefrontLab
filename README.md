@@ -93,6 +93,7 @@ python -m wavefrontlab examples --out example_runs
 ```
 
 `run` prints one result. `examples` writes result folders with inputs, outputs and SHA-256 hashes, which `verify` can check and recalculate.
+Setup and verification in a Linux cloud session: [docs/CLOUD_SETUP.md](docs/CLOUD_SETUP.md).
 Development installs, offline installation and the whole family are described in `docs/INSTALL.md` of the OpticalAgent repository.
 
 ## Mathematical foundations

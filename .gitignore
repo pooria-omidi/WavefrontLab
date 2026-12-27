@@ -29,3 +29,13 @@ Thumbs.db
 # Output written by the commands in the README
 demo_report/
 example_runs/
+.venv-gui/
+
+# Private engineering data and study output: never commit
+/private/
+*.zmx
+*.zar
+*.zos
+*.seq
+*.len
+*.opt
